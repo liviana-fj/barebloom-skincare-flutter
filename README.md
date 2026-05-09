@@ -1,4 +1,4 @@
-# mob8_widgets
+# flutter pub get
 
 A new Flutter project.
 
